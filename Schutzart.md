@@ -68,7 +68,30 @@ Die erste Kennziffer zeigt an, welchen Schutzumfang ein Gehäuse bezüglich **Be
 | **ISO 20653 / DIN EN 60529** | **Schutz gegen Fremdkörper** | **Schutz gegen Berührung** |
 | --- | --- | --- |
 | 0 | kein Schutz | kein Schutz |
-| 0 | kein Schutz | kein Schutz |
-| 0 | kein Schutz | kein Schutz |
-| 0 | kein Schutz | kein Schutz |
-| 0 | kein Schutz | kein Schutz |
+| 1 | Geschützt gegen feste Fremdkörper mit Durchmesser ≥ 50 mm | Geschützt gegen den Zugang mit dem Handrücken |
+| 2 | Geschützt gegen feste Fremdkörper mit Durchmesser ≥ 12,5 mm | Geschützt gegen den Zugang mit einem Finger |
+| 3 | Geschützt gegen feste Fremdkörper mit Durchmesser ≥ 2,5 mm | Geschützt gegen den Zugang mit einem Werkzeug |
+| 4 | Geschützt gegen feste Fremdkörper mit Durchmesser ≥ 1,0 mm | Geschützt gegen den Zugang mit einem Draht |
+| 5K / 5 | Geschützt gegen Staub in schädigender Menge | vollständiger Schutz gegen Berührung |
+| 6K / 6 | staubdicht | vollständiger Schutz gegen Berührung |
+
+<br/>
+
+#### Zweite Kennziffer des IP-Codes
+Die zweite Kennziffer zeigt an, welchen Schutzumfang ein Gehäuse bezüglich **Feuchtigkeit bzw. Wasser** bietet. Genauere Erläuterungen finden sich in den jeweiligen Normen.
+
+<br/>
+
+| **ISO 20653 / DIN EN 60529** | **Schutz gegen Fremdkörper** |
+| --- | --- |
+| 0 | kein Schutz |
+| 1 | Schutz gegen Tropfwasser | 
+| 2 | Schutz gegen fallendes Tropfwasser, wenn das Gehäuse bis zu 15° geneigt ist | 
+| 3 | Schutz gegen fallendes Sprühwasser bis 60° gegen die Senkrechte | 
+| 4 | Schutz gegen allseitiges Spritzwasser | 
+| 4K | Schutz gegen allseitiges Spritzwasser mit erhöhtem Druck | 
+| 5 | Schutz gegen Strahlwasser (Düse) aus beliebigem Winkel | 
+| 5 | Schutz gegen Strahlwasser (Düse) aus beliebigem Winkel | 
+| 5 | Schutz gegen Strahlwasser (Düse) aus beliebigem Winkel | 
+| 5 | Schutz gegen Strahlwasser (Düse) aus beliebigem Winkel | 
+| 5 | Schutz gegen Strahlwasser (Düse) aus beliebigem Winkel | 
