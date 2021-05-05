@@ -4,8 +4,8 @@ Im Folgenden wird die **Schutzart von elektronischen Betriebsmitteln** definiert
 <br/>
 
 * **[01 Definition](https://github.com/MarHer97/TechnicalKnowHow/wiki/Schutzart#01-definition)**
-* **02 Grundlagen**
-* **03 IP-Schutzart**
+* **[02 Grundlagen](https://github.com/MarHer97/TechnicalKnowHow/wiki/Schutzart#02-grundlagen)**
+* **[03 IP-Schutzart](https://github.com/MarHer97/TechnicalKnowHow/wiki/Schutzart#03-IP-Schutzart)**
 > * Normung
 > * Nomenklatur
 > > * Erste Kennziffer des IP-Codes
