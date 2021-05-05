@@ -3,7 +3,7 @@ Im Folgenden wird die **Schutzart von elektronischen Betriebsmitteln** definiert
 
 <br/>
 
-* **01 Definition**
+* **[01 Definition](https://github.com/MarHer97/TechnicalKnowHow/wiki/Schutzart#01-definition)**
 * **02 Grundlagen**
 * **03 IP-Schutzart**
 > * Normung
