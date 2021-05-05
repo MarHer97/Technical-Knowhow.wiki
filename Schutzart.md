@@ -79,6 +79,7 @@ Die erste Kennziffer zeigt an, welchen Schutzumfang ein Gehäuse bezüglich **Be
 
 #### Zweite Kennziffer des IP-Codes
 Die zweite Kennziffer zeigt an, welchen Schutzumfang ein Gehäuse bezüglich **Feuchtigkeit bzw. Wasser** bietet. Genauere Erläuterungen finden sich in den jeweiligen Normen.
+Bis zum Schutzgrad `IPX6` (bei `DIN EN 60529`) bzw. `IPX6K` (bei `ISO 20653`) sind die darunter liegenden Schutzgrade eingeschlossen. Bei den höheren Schutzarten gilt dies für die Wasserschutzgrade `7`, `8` und `9K` nicht automatisch. Falls ein Einschluss einer niedrigeren Schutzart gefordert wird, ist dies durch eine Doppelbezeichnung angegeben, beispielsweise `IPX6K/IPX9K`.
 
 <br/>
 
@@ -91,7 +92,22 @@ Die zweite Kennziffer zeigt an, welchen Schutzumfang ein Gehäuse bezüglich **F
 | 4 | Schutz gegen allseitiges Spritzwasser | 
 | 4K | Schutz gegen allseitiges Spritzwasser mit erhöhtem Druck | 
 | 5 | Schutz gegen Strahlwasser (Düse) aus beliebigem Winkel | 
-| 5 | Schutz gegen Strahlwasser (Düse) aus beliebigem Winkel | 
-| 5 | Schutz gegen Strahlwasser (Düse) aus beliebigem Winkel | 
-| 5 | Schutz gegen Strahlwasser (Düse) aus beliebigem Winkel | 
-| 5 | Schutz gegen Strahlwasser (Düse) aus beliebigem Winkel | 
+| 6 | Schutz gegen starkes Strahlwasser | 
+| 6K | Schutz gegen starkes Strahlwasser unter erhöhtem Druck, spezifisch für Straßenfahrzeuge | 
+| 7 | Schutz gegen zeitweiliges Untertauchen | 
+| 8 | Schutz gegen dauerndes Untertauchen. Soweit keine andere Angabe erfolgt, besteht ein Schutz bis 1 Meter Wassertiefe | 
+| 9 | Schutz gegen Wasser bei Hochdruck-/Dampfstrahlreinigung, speziell Landwirtschaft | 
+| 9K | Schutz gegen Wasser bei Hochdruck-/Dampfstrahlreinigung, spezifisch für Straßenfahrzeuge | 
+
+
+
+
+
+
+
+
+
+
+
+
+
