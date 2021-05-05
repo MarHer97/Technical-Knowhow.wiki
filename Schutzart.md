@@ -64,6 +64,11 @@ Wenn eine der beiden Kennziffern nicht angegeben werden muss oder soll, wird die
 Die erste Kennziffer zeigt an, welchen Schutzumfang ein Gehäuse bezüglich **Berührung bzw. Fremdkörper** bietet. Genauere Erläuterungen finden sich in den jeweiligen Normen.
 
 <br/>
+
 | **ISO 20653 / DIN EN 60529** | **Schutz gegen Fremdkörper** | **Schutz gegen Berührung** |
 | --- | --- | --- |
+| 0 | kein Schutz | kein Schutz |
+| 0 | kein Schutz | kein Schutz |
+| 0 | kein Schutz | kein Schutz |
+| 0 | kein Schutz | kein Schutz |
 | 0 | kein Schutz | kein Schutz |
