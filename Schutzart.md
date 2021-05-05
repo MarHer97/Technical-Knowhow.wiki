@@ -57,3 +57,13 @@ Alle Normen sind gültig, unterscheiden sich jedoch im Änderungsstand und im De
 Den in der Schutzartbezeichnung immer vorhandenen Buchstaben IP werden zwei Kennziffern (im Allgemeinen ohne Zwischenraum) angehängt. Diese zeigen an, welchen Schutzumfang ein Gehäuse bezüglich **_Berührung bzw. Fremdkörper (erste Kennziffer)** und **_Feuchtigkeit bzw. Wasser (zweite Kennziffer)_** bietet.
 
 Wenn eine der beiden Kennziffern nicht angegeben werden muss oder soll, wird diese durch den Buchstaben X ersetzt (zum Beispiel „IPX1“). Bei Bedarf können an die Ziffernkombination noch definierte Buchstaben zur genaueren Beschreibung der Schutzart angehängt werden. 
+
+<br/>
+
+#### Erste Kennziffer des IP-Codes
+Die erste Kennziffer zeigt an, welchen Schutzumfang ein Gehäuse bezüglich **Berührung bzw. Fremdkörper** bietet. Genauere Erläuterungen finden sich in den jeweiligen Normen.
+
+<br/>
+| **ISO 20653 / DIN EN 60529** | **Schutz gegen Fremdkörper** | **Schutz gegen Berührung** |
+| --- | --- | --- |
+| 0 | kein Schutz | kein Schutz |
