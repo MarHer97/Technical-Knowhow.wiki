@@ -10,8 +10,8 @@ Im Folgenden wird die **Schutzart von elektronischen Betriebsmitteln** definiert
 > * [Nomenklatur](https://github.com/MarHer97/TechnicalKnowHow/wiki/Schutzart#nomenklatur)
 > > * [Erste Kennziffer des IP-Codes](https://github.com/MarHer97/TechnicalKnowHow/wiki/Schutzart#erste-kennziffer-des-ip-codes)
 > > * [Zweite Kennziffer des IP-Codes](https://github.com/MarHer97/TechnicalKnowHow/wiki/Schutzart#zweite-kennziffer-des-ip-codes)
-> > * Kennbuchstabe für die dritte Kennziffer
-> > * Kennbuchstabe für die vierte Kennziffer
+> > * [Kennbuchstabe für die dritte Kennziffer](https://github.com/MarHer97/TechnicalKnowHow/wiki/Schutzart#kennbuchstabe-f%C3%BCr-die-dritte-kennziffer)
+> > * [Kennbuchstabe für die vierte Kennziffer](https://github.com/MarHer97/TechnicalKnowHow/wiki/Schutzart#kennbuchstabe-f%C3%BCr-die-vierten-kennziffer)
 
 <br/>
 
@@ -19,9 +19,9 @@ Im Folgenden wird die **Schutzart von elektronischen Betriebsmitteln** definiert
 
 ## 01 Definition 
 Die Schutzart gibt die Eignung von elektrischen Betriebsmitteln (zum Beispiel Geräten, Leuchten und Installationsmaterial) für verschiedene Umgebungsbedingungen an, zusätzlich den Schutz von Menschen gegen potenzielle Gefährdung bei deren Benutzung:
-* Schutz gegen Fremdkörper (**[Erste Kennziffer des IP-Codes](https://github.com/MarHer97/TechnicalKnowHow/wiki/Schutzart#erste-kennziffer-des-ip-codes)**)
-* Schutz gegen Berührung (**[Erste Kennziffer des IP-Codes](https://github.com/MarHer97/TechnicalKnowHow/wiki/Schutzart#erste-kennziffer-des-ip-codes)**)
-* Schutz gegen Wasser (**[Zweite Kennziffer des IP-Codes](https://github.com/MarHer97/TechnicalKnowHow/wiki/Schutzart#zweite-kennziffer-des-ip-codes)**)
+* Schutz gegen Fremdkörper ([Erste Kennziffer des IP-Codes](https://github.com/MarHer97/TechnicalKnowHow/wiki/Schutzart#erste-kennziffer-des-ip-codes))
+* Schutz gegen Berührung ([Erste Kennziffer des IP-Codes](https://github.com/MarHer97/TechnicalKnowHow/wiki/Schutzart#erste-kennziffer-des-ip-codes))
+* Schutz gegen Wasser ([Zweite Kennziffer des IP-Codes](https://github.com/MarHer97/TechnicalKnowHow/wiki/Schutzart#zweite-kennziffer-des-ip-codes))
 
 Die Schutzart ist von der **_elektrischen Schutzklasse_** zu unterscheiden. Während die Schutzart den Schutz aktiver Teile gegen Berührung, Eindringen von Fremdkörpern und Wasser sowie die Stoßfestigkeit definieren (sog. Gehäuseschutz), beschreibt die Schutzklasse Maßnahmen gegen gefährliche Spannungen an berührbaren, betriebsmäßig nicht unter Spannung stehenden leitfähigen Teilen von Betriebsmitteln. 
 
