@@ -109,7 +109,17 @@ Und die Materialien müssen elektrostatische Aufladung weitgehend vermeiden oder
 
 Es gibt zwei Strömungsprinzipien, die im Reinraum genutzt werden können. Beim turbulenten Reinraum herrscht überall eine Strömung in kleinen Wirbeln, die Verunreinigungen vom Boden und anderen Oberflächen weg in den Abluftbereich und damit aus dem Raum heraus tragen. Beim Laminarströmungs-Reinraum strömt die Luft von oben herunter und fegt alles von den Oberflächen weg in den Abluftbereich, der mit Filtern bestückt ist. <br/>
 
+**Vorteile von Sondermaschinen für Reinräume:**
+1. Mechanische Prozesse produzieren weniger Partikel
+2. Eigene Abluftsysteme
+3. Spezielle Oberflächen, antistatisch
+4. Abriebarm
+5. Wartungsarm
+6. Geringe Ausfallzeiten für notwendige Reinigung oder Wartung
+7. Gut und leicht zu reinigen
+8. Sparen Zeit und Geld
 
+<br/>
 <br/>
 
 <br/>
