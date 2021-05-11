@@ -91,9 +91,32 @@ Der `GMP-Leitfaden Annex 1` legt Reinraumklassen in A, B, C und D fest. Hier wer
 | D | 3.520.000 | 29.000 | nicht festgelegt | nicht festgelegt | 
 
 
+<br/>
+
+<br/>
+
+## 05 Anforderungen und Regeln für die im Reinraum eingesetzten Materialien
+Alle im **Reinraum eingesetzten Materialien müssen über abriebfeste Oberflächen verfügen**. Die **Anlagen und Geräte dürfen die herrschende Laminar-Luftströmung nicht oder nur minimal stören**. Und natürlich müssen **alle Produkte, Maschinen, Materialien und Werkzeuge gereinigt werden, bevor sie in den Reinraum gebracht werden**. Der Reinraum wird mit Überdruck beaufschlagt, seltener mit Unterdruck. Herrscht im Reinraum Unterdruck, soll das sicherstellen, dass keine gefährlichen Substanzen oder Krankheitserreger nach außen dringen können. <br/>
+
+Staub- und partikulare Arbeitsplätze werden in manchen Fällen von sogenannten Laminar-Flow-Einheiten geschaffen. Hierbei sorgt ein horizontaler oder vertikaler, gereinigter Luftstrom zusammen mit Vorhängen dafür, dass die Partikelkonzentrationen in der Luft und damit auch die Ablagerungen auf den Produkten reduziert werden. Klimatechnik sorgt immer dafür, dass Verunreinigungen sofort aus der Luft entfernt werden. Daher ist der Reinraum grundsätzlich mit Klimatechnik ausgestattet. Mehrstufige Filterungen und ein großer Luftdurchsatz sollen die Reinheit der Luft garantieren. <br/>
+
+Und die Materialien müssen elektrostatische Aufladung weitgehend vermeiden oder ableiten. <br/>
+
+Es gibt zwei Strömungsprinzipien, die im Reinraum genutzt werden können. Beim turbulenten Reinraum herrscht überall eine Strömung in kleinen Wirbeln, die Verunreinigungen vom Boden und anderen Oberflächen weg in den Abluftbereich und damit aus dem Raum heraus tragen. Beim Laminarströmungs-Reinraum strömt die Luft von oben herunter und fegt alles von den Oberflächen weg in den Abluftbereich, der mit Filtern bestückt ist. <br/>
 
 
+<br/>
 
+<br/>
+
+## 06 Arbeiten im Reinraum
+Arbeiten im Reinraum ist nur möglich, wenn vorher Reinraumkleidung angelegt wurde. Zusätzlich muss eine gründliche Reinigung und Desinfektion stattfinden, Personen dürfen den Reinraum nur über die speziell dafür installierten Schleusen betreten. Die Arbeit im Reinraum darf nur in der dafür vorgesehenen Arbeitsweise stattfinden, und es dürfen nur die vorgesehenen und für den Reinraum präparierten Materialien und Werkzeuge genutzt werden. Alles muss genau dokumentiert werden, so dass die Ursachen für Verunreinigungen zurückverfolgt und in Zukunft vermieden werden können. Reinraum und Zugangsbereiche werden aus diesem Grund in der Regel überwacht. <br/>
+
+Da in vielen Reinräumen gefährliche Substanzen oder Keime bearbeitet werden, muss auch beim Verlassen des Reinraums allen Vorschriften gefolgt werden. Reinigung und Desinfektion sowie ein Kleidungswechsel sind vorgeschrieben. Dies gilt für Personen, aber auch für Werkzeuge, Materialien und Geräte, die den Reinraum verlassen.
+
+<br/>
+
+<br/>
 
 
 
