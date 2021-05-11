@@ -93,7 +93,6 @@ Der `GMP-Leitfaden Annex 1` legt Reinraumklassen in A, B, C und D fest. Hier wer
 | C | 352.000 | 2.900 | 3.520.000 | 29.000 | 
 | D | 3.520.000 | 29.000 | nicht festgelegt | nicht festgelegt | 
 
-
 <br/>
 
 <br/>
@@ -107,7 +106,9 @@ Staub- und partikulare Arbeitsplätze werden in manchen Fällen von sogenannten 
 
 Und die Materialien müssen elektrostatische Aufladung weitgehend vermeiden oder ableiten. <br/>
 
-Es gibt zwei Strömungsprinzipien, die im Reinraum genutzt werden können. Beim turbulenten Reinraum herrscht überall eine Strömung in kleinen Wirbeln, die Verunreinigungen vom Boden und anderen Oberflächen weg in den Abluftbereich und damit aus dem Raum heraus tragen. Beim Laminarströmungs-Reinraum strömt die Luft von oben herunter und fegt alles von den Oberflächen weg in den Abluftbereich, der mit Filtern bestückt ist. <br/>
+Es gibt zwei Strömungsprinzipien, die im Reinraum genutzt werden können. Beim turbulenten Reinraum herrscht überall eine Strömung in kleinen Wirbeln, die Verunreinigungen vom Boden und anderen Oberflächen weg in den Abluftbereich und damit aus dem Raum heraus tragen. Beim Laminarströmungs-Reinraum strömt die Luft von oben herunter und fegt alles von den Oberflächen weg in den Abluftbereich, der mit Filtern bestückt ist. 
+
+<br/>
 
 **Vorteile von Sondermaschinen für Reinräume:**
 1. Mechanische Prozesse produzieren weniger Partikel
@@ -120,6 +121,12 @@ Es gibt zwei Strömungsprinzipien, die im Reinraum genutzt werden können. Beim 
 8. Sparen Zeit und Geld
 
 <br/>
+
+**Materialien:**
+Wie erwähnt, spielen Materialien eine entscheidende Rolle. Sie müssen über eine **sehr gut zu reinigende Oberfläche verfügen und im besten Fall auch noch antistatisch wirken**, was wir z.B. mit Spezialkunststoffen wie PEEK oder speziellen Legierungen gewährleisten. Wir sprechen also entweder von elektrisch leitfähigen Kunststoffen oder metallischen Materialien, die verwendet werden. <br/>
+
+Nutzt man andere Materialien, kann die Maschine Schwebstoffe in der Umgebung elektrostatisch anziehen und bei einer unkontrollierten Entladung wieder abwerfen, womit die Partikelkonzentration sich maximal erhöhen würde. Das käme einer Katastrophe gleich, da man nicht nur die aktuell verarbeitete Charge verliert, sondern ggf. auch noch den Reinraum komplett reinigen müsste. Natürlich kann man auch andere Wege gehen, um solche Entladungen oder verstärkten Partikelausstoß zu vermeiden, diese sind meist aber noch aufwändiger. Ein hochwertiges Material ist damit die Basis für eine Sondermaschine, die im Reinraum eingesetzt werden kann. Theoretisch lassen sich vorhandene Standardmaschinen entsprechend nachrüsten. Das ist aber in der Regel wenig wirtschaftlich, da auch die mechanischen Prozesse angepasst werden müssten.
+
 <br/>
 
 <br/>
