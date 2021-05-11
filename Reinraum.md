@@ -96,6 +96,29 @@ Der `GMP-Leitfaden Annex 1` legt Reinraumklassen in A, B, C und D fest. Hier wer
 
 <br/>
 
+#### Reinraumklassen nach `EN ISO 14644` für Halbleitertechnik
+Die `EN ISO 14644` ist eine Norm für Reinräume und zugehörige Reinraumbereiche. Die Teile 1 und 2 der Norm lösten den alten `US Federal Standard 209E` ab. Dieser ist in den Jahren zuvor zum Ermitteln einer Reinraumklassifikation verwendet worden. Aus diesem Grund baut die `EN ISO 14644` auf ihm auf, und die Reinraumklassifikationen sind mit denen des Federal Standard vergleichbar.
+
+In Deutschland ist die Norm als `DIN-Norm DIN EN ISO 14644` veröffentlicht.
+
+| **Klasse** | **≥ 0,1 µm** | **≥ 0,2 µm**  | **≥ 0,3 µm**  | **≥ 0,5 µm**  | **≥ 1,0 µm**  | **≥ 5 µm**  | 
+| --- | --- | --- | --- | --- | --- | --- | 
+| ISO 1 | 10 |  |  |  |  |  | 
+| ISO 2 | 100 | 24 | 10| | | | 
+| ISO 3 | 1.000 | 237 | 102 | 35 |  |  | 
+| ISO 4 | 10.000| 2.370 | 1.020 | 352 | 83 |  | 
+| ISO 5 | 100.000| 23.700 | 10.200 | 3.520 | 832 |  | 
+| ISO 6 | 1.000.000| 237.000 | 102.000 | 35.200 | 8.320 | 293 | 
+| ISO 7 | |  |  | 352.000 | 83.200 | 2.930 | 
+| ISO 8 | |  |  | 3.520.000 | 832.000 | 29.300 | 
+| ISO 9 | |  |  | 35.200.000 | 8.320.000 | 293.000 | 
+
+<br/>
+
+Die Norm behandelt als Thema **Reinräume für den Halbleiterbereich** (Schutz des Produktes vor dem Menschen und Umweltbedingungen), sowie für Biologische Gefahrenstoffe (Schutz des Menschen und der Umwelt vor dem Produkt), ist aber auch für die **Pharmaindustrie verbindlich**, da Parenteralia (Injektions-Arzneimittel) ebenso unter strengen Reinraumbedingungen produziert werden müssen.
+
+<br/>
+
 <br/>
 
 ## 05 Anforderungen und Regeln für die im Reinraum eingesetzten Materialien
