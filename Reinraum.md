@@ -122,7 +122,7 @@ Es gibt zwei Strömungsprinzipien, die im Reinraum genutzt werden können. Beim 
 
 <br/>
 
-**Materialien:**
+**Materialien:** <br/>
 Wie erwähnt, spielen Materialien eine entscheidende Rolle. Sie müssen über eine **sehr gut zu reinigende Oberfläche verfügen und im besten Fall auch noch antistatisch wirken**, was wir z.B. mit Spezialkunststoffen wie PEEK oder speziellen Legierungen gewährleisten. Wir sprechen also entweder von elektrisch leitfähigen Kunststoffen oder metallischen Materialien, die verwendet werden. <br/>
 
 Nutzt man andere Materialien, kann die Maschine Schwebstoffe in der Umgebung elektrostatisch anziehen und bei einer unkontrollierten Entladung wieder abwerfen, womit die Partikelkonzentration sich maximal erhöhen würde. Das käme einer Katastrophe gleich, da man nicht nur die aktuell verarbeitete Charge verliert, sondern ggf. auch noch den Reinraum komplett reinigen müsste. Natürlich kann man auch andere Wege gehen, um solche Entladungen oder verstärkten Partikelausstoß zu vermeiden, diese sind meist aber noch aufwändiger. Ein hochwertiges Material ist damit die Basis für eine Sondermaschine, die im Reinraum eingesetzt werden kann. Theoretisch lassen sich vorhandene Standardmaschinen entsprechend nachrüsten. Das ist aber in der Regel wenig wirtschaftlich, da auch die mechanischen Prozesse angepasst werden müssten.
