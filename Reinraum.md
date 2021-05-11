@@ -39,6 +39,9 @@ Je nach Verwendung wird nur die Partikelanzahl oder auch die Anzahl der Keime ü
 
 Um die geforderten Bedingungen herzustellen, werden diverse Verfahren angewendet, um zu verhindern, dass unerwünschte Partikel in die Luft gelangen können und um bereits in der Luft befindliche Partikel wieder zu entfernen.
 
+<br/> 
+
+### Wesentliche Einflussfaktoren
 **Einflussfaktor Mensch:** <br/>
 Da in der Regel der Mensch die größte Quelle für Partikel und andere Verschmutzungen ist, helfen eine angepasste Arbeitskleidung, spezielle Arbeitsmittel und Werkzeuge, sowie die entsprechende Arbeitstechnik, die spezifizierte Reinraumklasse einzuhalten. So gibt es beispielsweise spezielles fusselfreies Reinraumpapier, Reinraumkleidung, Kopfhauben und Überzieher für die Schuhe.
 
