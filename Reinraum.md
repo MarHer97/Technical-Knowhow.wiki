@@ -1,0 +1,90 @@
+
+Im Folgenden wird der **Reinraum** definiert und beschrieben. Die vorliegende Page umfasst die folgenden Themen:
+
+<br/>
+
+* **[01 Definition](https://github.com/MarHer97/TechnicalKnowHow/wiki/Schutzart#01-definition)**
+* **[02 Grundlagen](https://github.com/MarHer97/TechnicalKnowHow/wiki/Schutzart#02-grundlagen)**
+* **[03 IP-Schutzart](https://github.com/MarHer97/TechnicalKnowHow/wiki/Schutzart#03-IP-Schutzart)**
+> * [Normung](https://github.com/MarHer97/TechnicalKnowHow/wiki/Schutzart#normung)
+> * [Nomenklatur](https://github.com/MarHer97/TechnicalKnowHow/wiki/Schutzart#nomenklatur)
+> > * [Erste Kennziffer des IP-Codes](https://github.com/MarHer97/TechnicalKnowHow/wiki/Schutzart#erste-kennziffer-des-ip-codes)
+> > * [Zweite Kennziffer des IP-Codes](https://github.com/MarHer97/TechnicalKnowHow/wiki/Schutzart#zweite-kennziffer-des-ip-codes)
+> > * [Kennbuchstabe für die dritte Kennziffer](https://github.com/MarHer97/TechnicalKnowHow/wiki/Schutzart#kennbuchstabe-f%C3%BCr-die-dritte-kennziffer)
+> > * [Kennbuchstabe für die vierte Kennziffer](https://github.com/MarHer97/TechnicalKnowHow/wiki/Schutzart#kennbuchstabe-f%C3%BCr-die-vierten-kennziffer)
+
+<br/>
+
+<br/>
+
+## 01 Definition und Funktionsweise
+Ein **Rein- oder Reinstraum** ist ein Raum, in dem die Konzentration luftgetragener Teilchen sehr gering gehalten wird. <br/>
+
+Rein- und Reinsträume werden für spezielle Fertigungsverfahren – vor allem in der Halbleiterfertigung – benötigt, wo in gewöhnlicher Umgebungsluft befindliche Partikel die Strukturierung integrierter Schaltkreise im Bereich von Bruchteilen eines Mikrometers stören würden. Weitere Anwendungen von Reinräumen oder Reinraumtechnik finden sich in der Optik- und Lasertechnologie, der Luft- und Raumfahrttechnik, den Biowissenschaften und der medizinischen Forschung und Behandlung, der Forschung und keimfreien Produktion von Lebensmitteln und Arzneimitteln und in der Nanotechnologie. <br/>
+
+**Funktionsweise:** <br/>
+Ein Reinraum wird so konstruiert, dass die Anzahl luftgetragener Teilchen, die in den Raum eingebracht werden oder dort entstehen, so gering wie möglich ist. Je nach Verwendung wird nur die Partikelanzahl oder auch die Anzahl der Keime überwacht, wie dies beispielsweise bei der Herstellung pharmazeutischer Produkte nötig ist. Andere Parameter wie Temperatur, Luftfeuchtigkeit und Druck werden in der Regel ebenfalls konstant gehalten, um jederzeit vergleichbare Bedingungen zu schaffen.
+
+Um die geforderten Bedingungen herzustellen, werden diverse Verfahren angewendet, um zu verhindern, dass unerwünschte Partikel in die Luft gelangen können und um bereits in der Luft befindliche Partikel wieder zu entfernen.
+
+**Einflussfaktor Mensch:** <br/>
+Da in der Regel der Mensch die größte Quelle für Partikel und andere Verschmutzungen ist, helfen eine angepasste Arbeitskleidung, spezielle Arbeitsmittel und Werkzeuge, sowie die entsprechende Arbeitstechnik, die spezifizierte Reinraumklasse einzuhalten. So gibt es beispielsweise spezielles fusselfreies Reinraumpapier, Reinraumkleidung, Kopfhauben und Überzieher für die Schuhe.
+
+Der Reinstraumzugang erfolgt meist über eine Folge verschiedener Reinraumbereiche mit fallender Reinraumklasse. Zwischen diesen Bereichen erfolgt in der Regel ein Kleidungswechsel. Um Verschmutzungen von Gegenständen, die mit dem Fußboden in Berührung kommen (z. B. Schuhsohlen), zu minimieren, befinden sich an den jeweiligen Zugängen spezielle klebrige Fußmatten. Der Zugang zum Reinstraum selbst erfolgt zusätzlich über Personal- und Materialschleusen, in denen wiederum starke Luftströmungen und Filtersysteme vorhandene Partikel aufwirbeln und absaugen, so dass keine zusätzliche Verunreinigung von außerhalb eingetragen wird.
+
+In einigen Reinräumen wie Operationssälen müssen sich die Mitarbeiter und Besucher vorher einer Reinigung unterziehen oder zumindest Schutzkleidung anlegen. <br/>
+
+**Einflussfaktor Geräte und Materialien:** <br/>
+Materialien, die in Reinräumen eingesetzt werden, müssen über **abriebfeste Oberflächen** verfügen. **Aufgestellte Anlagen und Geräte dürfen die laminare Luftströmung nur minimal stören**. Teile und Maschinen, die in den Reinraum gebracht werden sollen, müssen vorher gereinigt werden. Ein Reinraum wird im Regelfall mit Überdruck (Überdruckbelüftung) beaufschlagt. In Sonderfällen werden Reinräume auch mit Unterdruck betrieben, was verhindert, dass z. B. gefährliche Substanzen oder Krankheitserreger nach außen dringen können.
+
+<br/>
+
+<br/>
+
+## 02 Strömungsprinzipien für Reinräume
+Es wird grundsätzlich zwischen einer turbulenten Verdünnungsströmung und einer turbulenzarmen Verdrängungsströmung unterschieden:
+1. Bei der **turbulenten Verdünnungs- oder Mischströmung** wird die gefilterte Reinluft turbulent (verwirbelnd) in den Reinraum eingeführt und erzeugt eine stetige Verdünnung der Partikelkonzentration. Die geforderte Reinraumklasse wird dann bei reinraumgerechtem Verhalten des Personals aufrechterhalten. Hier ist besonders darauf zu achten, dass Partikel erzeugende Objekte und Vorgänge im Reinraum minimiert werden.
+2. Bei der **turbulenzarmen Verdrängungsströmung**, die auch „laminar flow“ genannt wird, strömt die Reinluft turbulenzarm und in der Regel vertikal in den Reinraum und bewirkt, dass die sensiblen Arbeitsbereiche und Maschinen möglichst gering kontaminiert werden. Die Luft entweicht dann auf der gegenüberliegenden Fläche, in der Regel durch den perforierten Doppelboden, aus dem Raum und wird zur wiederholten Filterung zum Umluftgerät zurückgeführt.
+
+<br/>
+
+<br/>
+
+## 03 Reinraumklassen
+Für Reinsträume, wie sie in der Mikroelektronik Verwendung finden, gibt es mehrere hierarchische Bereiche mit entsprechender Reinraumklasse. So umgibt den Reinstraum (Klasse ISO 4 und besser), in dem mit Substraten gearbeitet wird, ein abgetrennter Bereich mit den benötigten Anlagen zur Beschichtung und Strukturierung. <br/>
+
+Um einen Reinraum betreiben zu können, müssen nach dem Bau und während des Betriebs Partikelmessungen durchgeführt werden. Aufgrund dieser Messungen kann eine Klassifizierung der Reinheit des Raumes nach einer Norm vollzogen werden. Beispielsweise dürfen bei Klasse ISO 5 (US alt: Klasse 100) max. 100 Partikel von min. 0,5 µm Durchmesser pro Kubikfuß (3,5 Partikel pro Liter) enthalten sein.
+
+<br/>
+
+### Branchenabhängige Reinraumdefinitionen
+
+| **Branche** | **Hauptkontamination** | **Hauptnorm** |
+| --- | --- | --- |
+| Halbleitertechnik | Partikel | `US Federal Standard 209E, abgelöst durch ISO 14644-1 und ISO 14644-2` |
+| europäische Raumfahrttechnik | Partikel | `ECSS-Q-ST-70-01, auf Basis der ISO 14644` |
+| Lebensmitteltechnik | Mikroorganismen | `VDI 2083` |
+| Pharmazie | Keimzahl (KB) | `EU-GMP Leitfaden, Annex 1 Herstellung steriler Arzneimittel` |
+
+<br/>
+
+#### Reinraumklassen nach `GMP-Leitfaden Annex 1` für die Pharmabranche
+Die Reinraumklasse ist abhängig von der **maximal erlaubten Partikelzahl je m3 sowie von Ruhe- oder Betriebszustand**.
+
+| **Klasse** | **Ruhezustand ≥ 0,5 µm** | **Ruhezustand ≥ 5 µm** | **Ruhezustand ≥ 0,5 µm** | **Ruhezustand ≥ 0,5 µm** | 
+| --- | --- | --- | --- | --- | 
+| A | 3.520 | 20 | 3.520 | 20 | 
+| B | 3.520 | 29 | 352.000 | 2.900 | 
+| C | 352.000 | 2.900 | 3.520.000 | 29.000 | 
+| D | 3.520.000 | 29.000 | nicht festgelegt | nicht festgelegt | 
+
+
+
+
+
+
+
+
+
+
+
