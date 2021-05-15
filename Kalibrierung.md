@@ -52,6 +52,8 @@ Die Einhaltung der Fehlergrenzen muss im Rahmen der Prüfmittelüberwachung oder
 
 <br/>
 
+<br/>
+
 #### Allgemeine Anforderungen an die Kalibrierfähigkeit 
 Die allgemeinen Anforderungen an die Kalibrierfähigkeit von Dosiergeräten lassen sich in drei Schwerpunkte unterteilen:
 - Anforderungen aus der Norm `DIN EN ISO 8655`
@@ -75,6 +77,8 @@ Diese Anforderungen unterscheiden sich je nach Angabe und Umfang der Produktinf
 
 <br/>
 
+<br/>
+
 #### Begriffsbestimmungen der Norm
 - **Kalibrierschein:** <br/>
 Kalibrierscheine dokumentieren die Ergebnisse von Kalibrierungen einschließlich ihrer Messunsicherheit. <br/>
@@ -88,6 +92,23 @@ Das Nutzvolumen eines Volumenmessgerätes mit variablem Volumen ist ein Teilbere
 - **Gewähltes Volumen:** <br/>
 Das gewählte Volumen VS eines Volumenmessgerätes mit variablem Volumen ist das vom Anwender eingestellte Volumen, um aus dem Nutzvolumen eines Kolbenhubgerätes ein ausgewähltes Volumen zu dosieren. Bei Volumenmessgeräten mit festem Volumen entspricht das gewählte Volumen dem Nennvolumen.
 
+<br/>
 
+<br/>
+
+#### Umgebungsbedingungen
+**Für den Erhalt präziser Messergebnisse ist es erforderlich, die Kalibrierung bei stabilen Umgebungsbedingungen durchzuführen.** <br/>
+
+Die Umgebungsbedingungen
+- Lufttemperatur
+- relative Luftfeuchte
+- Luftdruck
+haben Einfluss auf
+- Wägetechnik
+- Kalibriergegenstand
+- Prüfflüssigkeit
+und damit einen wesentlichen Einfluss auf das Kalibrierergebnis des Kalibriergegenstands und die dazugehörige Messunsicherheitsbilanz. <br/>
+
+Die Einhaltung vorgegebener Umgebungsbedingungen durch Klimatisierung ist eine wichtige Voraussetzung für die Kalibrierung. Die Kalibrierung ist nach Temperaturausgleich zwischen Kalibriergegenstand und Umgebung durchzuführen. Eine ausreichende Angleichzeit des Kalibriergegenstandes von mindestens 2 h ist zu berücksichtigen. Die Umgebungsbedingungen zum Zeitpunkt der Kalibrierung sind zu protokollieren. Es ist darauf zu achten, dass auch die Schwankungen der Umgebungsbedingungen während der Kalibrierung beobachtet und protokolliert werden. 
 
 
