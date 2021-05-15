@@ -32,9 +32,48 @@ Genauer definiert bedeutet es die Ermittlung des Zusammenhangs zwischen dem dosi
 #### Gründe für die Kalibrierung
 - Volumetrische Geräte dosieren ausschließlich volumenbezogen, weshalb sie zu kalibrieren sind: **Bei volumetrischen Dosiergeräten erfolgt keine Messung der ausgetragenen Masse, weshalb ein Zusammenhang zwischen dem Fördervolumen des Dosiergerätes und der dosierten Masse herzustellen ist.** D.h. weil volumetrische Dosiersysteme die ausgetragene Masse nicht wiegen, müssen sie für die Dosierungen kalibriert werden. <br/>
 
+- Die Kalibrierung von Dosiergeräten dient der Feststellung der Abweichung des dosierten Volumens vom gewählten Prüfvolumen. Die messtechnische Richtigkeit, einschließlich der Messunsicherheitsbetrachtung der ermittelten Messergebnisse, ist entscheidend für die 
+Umsetzung von qualitätsrelevanten messtechnischen Vorgaben in der Medizin, Pharmazie u.a.. Dabei ist die metrologische Rückführung auf nationale oder internationale Normale zu sichern. <br/> 
+
 - Ziel der Kalibrierung ist es, die Masse des ausgetragenen Dosiervolumens über einen definierten Zeitraum bei einer definierten Ausgabegeschwindigkeit des Dosiergerätes zu bestimmen. Das ermöglicht es der Steuerung, die exakten (Masse-)Verhältnisse der geforderten Rezeptur zu dosieren. <br/>
 
 - Dosiergeräte werden unter vorgegebenen und definierten Umgebungsbedingungen kalibriert. Umgebungsbedingungen, wie Temperatur, Druck, Art des Dosiermediums oder Geschwindigkeiten können das Dosiervolumen beeinflussen. Das beeinflusst dann die Mess- und Dosiergenauigkeit. Bei regelmäßiger Prüfung und qualifizierter Nachkalibrierung wird das Dosiersystem mehr oder weniger gemäß den Anforderungen dosieren. Wenn er aber nicht regelmäßig geprüft, angepasst und/oder kalibriert wird, wird die Dosiergenauigkeit darunter leiden. Es werden dann mehr oder weniger an teurem Dosiermedien verbraucht und/oder sogar die Qualität der Endprodukte beeinflusst.
 
+<br/>
 
+<br/>
+
+### 03 Prüfnorm DIN EN ISO 8655 
+**Die meist verwendete Prüfnorm für Dosiergeräte wie Pipetten und Dispenser und deren Kalibrierung ist die Norm `DIN EN ISO 8655`.** <br/>
+
+Die Norm legt die maximal zulässige zufälligen und systematischen Messabweichungen für die unterschiedlichen Liquid-Handling-Systeme fest. Die in ihr festgelegten Fehlergrenzen beziehen sich immer auf das Gesamtsystem, bestehend aus dem Dosiergerät und Zubehör. <br/>
+
+Die Einhaltung der Fehlergrenzen muss im Rahmen der Prüfmittelüberwachung oder der analytischen Qualitätssicherung **mindestens einmal pro Jahr** überprüft werden. 
+
+<br/>
+
+#### Allgemeine Anforderungen an die Kalibrierfähigkeit 
+Die allgemeinen Anforderungen an die Kalibrierfähigkeit von Dosiergeräten lassen sich in drei Schwerpunkte unterteilen:
+- Anforderungen aus der Norm `DIN EN ISO 8655`
+- Anforderungen aus den Produktinformationen der Hersteller
+- Zusätzliche Anforderungen aus der gängigen Praxis
+
+<br/>
+
+##### Anforderungen aus der Norm `DIN EN ISO 8655`
+Für die Kalibrierungen sind die Anforderungen aus `Teil 1, Teil 5 und Teil 6 der DIN EN ISO 8655` umzusetzen, soweit nicht in dieser Richtlinie eine Einschränkung oder Präzisierung vorgenommen wird.
+
+<br/>
+
+##### Anforderungen aus den Produktinformationen der Hersteller
+Diese Anforderungen unterscheiden sich je nach Angabe und Umfang der Produktinformationen des jeweiligen Herstellers. Zu den wichtigsten Anforderungen zählen:
+- Hinweise zur Bedienung, Einsatzausschlüsse, Pflege und Reinigung
+- Typ und Herstellerangabe des Dosiergerätes
+- Hinweise zum Einsetzen der Dispensertips
+- Angabe der zu verwendenden bzw. verwendbaren Dispensertips mit entsprechenden Volumenangaben
+- Angabe der Herstellerspezifikation mit den zulässigen Toleranzen der zufälligen und systematischen Messabweichung mit Bezug auf die Justage (In/Ex) und Bezugstemperatur
+
+<br/>
+
+#####
 
