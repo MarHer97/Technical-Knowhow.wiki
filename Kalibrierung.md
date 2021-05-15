@@ -75,5 +75,19 @@ Diese Anforderungen unterscheiden sich je nach Angabe und Umfang der Produktinf
 
 <br/>
 
-#####
+#### Begriffsbestimmungen der Norm
+- **Kalibrierschein:** <br/>
+Kalibrierscheine dokumentieren die Ergebnisse von Kalibrierungen einschließlich ihrer Messunsicherheit. <br/>
+
+- **Dispenser:** <br/>
+Dispenser dienen der wiederholten Abgabe (Dosierung) von abgemessenen Flüssigkeitsvolumina. Einzelhubdispenser liefern eine einzige Dosierung von jedem Füllhub. Mehrfachdispenser oder Geräte mit schrittweiser Auflösung liefern mehrere Dosierungen von jedem Füllhub. <br/>
+
+- **Nutzvolumen:** <br/>
+Das Nutzvolumen eines Volumenmessgerätes mit variablem Volumen ist ein Teilbereich des Nennvolumens, innerhalb dessen Dosierungen unter Einhaltung der in der internationalen Norm `ISO 8655` festgelegten Fehlergrenzen durchführbar sind. Die Obergrenze des Nutzvolumens ist stets das Nennvolumen. Soweit vom Anbieter nicht anderweitig festgelegt, beträgt die Untergrenze 10 % des Nennvolumens. <br/>
+
+- **Gewähltes Volumen:** <br/>
+Das gewählte Volumen VS eines Volumenmessgerätes mit variablem Volumen ist das vom Anwender eingestellte Volumen, um aus dem Nutzvolumen eines Kolbenhubgerätes ein ausgewähltes Volumen zu dosieren. Bei Volumenmessgeräten mit festem Volumen entspricht das gewählte Volumen dem Nennvolumen.
+
+
+
 
