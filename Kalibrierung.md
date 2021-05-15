@@ -115,4 +115,30 @@ und damit einen wesentlichen Einfluss auf das Kalibrierergebnis des Kalibriergeg
 
 Die Einhaltung vorgegebener Umgebungsbedingungen durch Klimatisierung ist eine wichtige Voraussetzung für die Kalibrierung. Die Kalibrierung ist nach Temperaturausgleich zwischen Kalibriergegenstand und Umgebung durchzuführen. Eine ausreichende Angleichzeit des Kalibriergegenstandes von mindestens 2 h ist zu berücksichtigen. Die Umgebungsbedingungen zum Zeitpunkt der Kalibrierung sind zu protokollieren. Es ist darauf zu achten, dass auch die Schwankungen der Umgebungsbedingungen während der Kalibrierung beobachtet und protokolliert werden. 
 
+<br/>
 
+<br/>
+
+#### Informationen zur Reinigung und Wartung 
+**Bei regelmäßiger Reinigung und Wartung der Dosiergeräte ist sichergestellt, dass die angegebenen Messabweichungen eingehalten werden.** <br/> 
+
+Wie häufig ein Dosiergerät gereinigt und gewartet werden muss, ist abhängig von der Nutzungsintensität und den dosierten Chemikalien. Bei intensiver Nutzung oder bei der Dosierung von aggressiven Chemikalien sind kürzere Reinigungsintervalle sinnvoll. Informationen zur Reinigung, Pflege, Instandhaltung, Sterilisation und Desinfektion finden sich normalerweise in der Bedienungsanleitung der jeweiligen Dosiergeräte. **Vor einer Kalibrierung wird eine Reinigung/Wartung empfohlen!** <br/>
+
+**Ausnahme:** <br/>
+Wenn der Ist-Zustand von Dosiergeräten zu erfassen ist, um Rückschlüsse auf Analysenergebnisse zu ziehen, kann eine Kalibrierung vor der Wartung/Reinigung sinnvoll sein. In diesem Fall wird jedoch nach der Reinigung/Wartung eine zweite Kalibrierung durchgeführt.
+
+<br/>
+
+<br/>
+
+#### Prüfintervalle 
+**Die Veränderung der systematischen und zufälligen Messabweichung ist ein schleichender Prozess. Er wird besonders durch aggressive Chemikalien beschleunigt. Es gibt keine generelle Regel oder Berechnungsbasis zur Festlegung sinnvoller Zeitabstände.** <br/>
+
+Aus Kalibrierergebnissen, die über einen längeren Zeitraum dokumentiert wurden, lassen sich Rückschlüsse auf eine individuelle Kalibrierfrequenz ziehen. **Prüfintervalle können von Laborvorschriften vorgegeben werden. Die `ISO 8655` fordert eine jährliche Kalibrierung.** <br/> 
+
+**Kürzere Zeitabstände für eine Instandhaltung, Wartung und Kalibrierung sind abhängig von den Faktoren:**
+- Nutzungshäufigkeit, 
+- Genauigkeitsanforderung an das Dosiergerät, 
+- Handhabung, 
+- Chemikalien, 
+- Laborvorschriften. 
