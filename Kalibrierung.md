@@ -100,13 +100,17 @@ Das gewählte Volumen VS eines Volumenmessgerätes mit variablem Volumen ist das
 **Für den Erhalt präziser Messergebnisse ist es erforderlich, die Kalibrierung bei stabilen Umgebungsbedingungen durchzuführen.** <br/>
 
 Die Umgebungsbedingungen
+
 - Lufttemperatur
 - relative Luftfeuchte
 - Luftdruck
+
 haben Einfluss auf
+
 - Wägetechnik
 - Kalibriergegenstand
 - Prüfflüssigkeit
+
 und damit einen wesentlichen Einfluss auf das Kalibrierergebnis des Kalibriergegenstands und die dazugehörige Messunsicherheitsbilanz. <br/>
 
 Die Einhaltung vorgegebener Umgebungsbedingungen durch Klimatisierung ist eine wichtige Voraussetzung für die Kalibrierung. Die Kalibrierung ist nach Temperaturausgleich zwischen Kalibriergegenstand und Umgebung durchzuführen. Eine ausreichende Angleichzeit des Kalibriergegenstandes von mindestens 2 h ist zu berücksichtigen. Die Umgebungsbedingungen zum Zeitpunkt der Kalibrierung sind zu protokollieren. Es ist darauf zu achten, dass auch die Schwankungen der Umgebungsbedingungen während der Kalibrierung beobachtet und protokolliert werden. 
