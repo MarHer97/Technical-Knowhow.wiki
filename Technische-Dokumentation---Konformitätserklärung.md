@@ -86,3 +86,69 @@ Darüber hinaus müssen Sie darlegen, wie Sie mit den identifizierten Risiken um
 **Bei Importprodukten muss der Einführer sicherstellen, dass die Konformitätserklärung dem Produkt beim Versand beiliegt.** Ferner ist er dazu verpflichtet, eine Kopie der Erklärung für einen Zeitraum von zehn Jahren ab dem Zeitpunkt des Inverkehrbringens des Produkts aufzubewahren.
 
 **Sie müssen die EU-Konformitätserklärung in die Sprache(n) übersetzen lassen, die in dem EU-Mitgliedstaat, in dem Ihr Produkt in den Verkehr gebracht wird, vorgeschrieben sind.**
+
+<br/>
+
+<br/>
+
+### Konformitätsbewertung
+
+**Als Hersteller sind Sie verpflichtet, eine Risikoanalyse durchzuführen und sicherzustellen, dass Ihre Produkte bestimmten Vorschriften entsprechen, bevor Sie sie in der EU in Verkehr bringen.**
+
+**Dieser Prozess wird als Konformitätsbewertung bezeichnet und reicht von der Entwurfs- bis hin zur Produktionsphase eines Erzeugnisses.** Auch wenn Sie den Entwurf oder die Produktion Ihrer Erzeugnisse an Subunternehmer vergeben, sind Sie dazu verpflichtet, zu gewährleisten, dass die Konformitätsbewertung durchgeführt wird.
+
+**Die Ergebnisse der Konformitätsbewertung müssen in die technische Dokumentation aufgenommen werden.**
+
+<br/>
+
+<br/>
+
+#### Wie Sie die Einhaltung der EU-Vorschriften nachweisen
+Sie sollten in Erfahrung bringen, ob es EU-Vorschriften gibt, die für Ihr Produkt gelten. Wenn dies der Fall ist, müssen Sie sicherstellen, dass Ihr Produkt diesen Vorschriften entspricht, bevor es in der EU frei gehandelt werden kann.
+
+**Sofern es harmonisierte Normen gibt, können Sie die Einhaltung der EU-Vorschriften mithilfe dieser Normen nachweisen.**
+
+<br/>
+
+##### Was sind harmonisierte Normen?
+**[Harmonisierte Normen](https://europa.eu/youreurope/business/product-requirements/standards/standards-in-europe/index_de.htm) werden von anerkannten europäischen Normungsorganisationen entwickelt**: 
+- dem Europäischen Komitee für Normung (CEN), 
+- dem Europäischen Komitee für elektrotechnische Normung (CENELEC) und 
+- dem Europäischen Institut für Telekommunikationsnormen (ETSI). 
+
+**Wenn Sie sich beim Entwurf und bei der Herstellung Ihrer Produkte an harmonisierte Normen halten, stellen Sie sicher, dass Ihre Produkte den anwendbaren EU-Vorschriften entsprechen – damit begründen Sie die Konformitätsvermutung.**
+
+<br/>
+
+##### Bin ich verpflichtet, harmonisierte Normen einzuhalten?
+Nein, die Anwendung der harmonisierten Normen erfolgt weiterhin auf freiwilliger Basis. Es steht Ihnen frei, sich für eine andere technische Lösung zu entscheiden, um die Einhaltung der gesetzlich vorgeschriebenen Anforderungen nachzuweisen.
+
+**Wenn Sie bei Ihrer Konformitätsbewertung nicht auf harmonisierte Normen zurückgreifen möchten, können Sie die Konformität des Produkts anhand von technischen Bestimmungen, etwa nationalen Normen oder nicht harmonisierten europäischen oder internationalen Normen, oder Ihren eigenen technischen Spezifikationen nachweisen.** In diesen Fällen müssen Sie in Ihrer technischen Dokumentation ausführlich erläutern, auf welche Weise Sie die Übereinstimmung Ihrer Produkte mit den gesetzlichen Anforderungen gewährleisten.
+
+<br/>
+
+<br/>
+
+#### Bewertung der Konformität Ihrer Produkte
+**In manchen Fällen können Sie – als Hersteller – eine Selbsteinschätzung Ihres Produkts vornehmen, in anderen Fällen müssen Sie eine [ Konformitätsbewertungsstelle](https://ec.europa.eu/growth/single-market/goods/building-blocks/notified-bodies_en)(auch als „notifizierte Stelle" bezeichnet) hinzuziehen, die Sie unterstützt.**
+
+Konsultieren Sie die für Ihre Produkte maßgeblichen EU-Rechtsvorschriften, um in Erfahrung zu bringen, ob Sie Unterstützung benötigen.
+
+<br/>
+
+##### Konformitätsbewertungsstellen
+Notifizierte Stellen werden von den EU-Ländern benannt und damit beauftragt, die Konformitätsbewertung bestimmter Produkte vorzunehmen, bevor diese in Verkehr gebracht werden dürfen.
+
+Auf der **[NANDO-Website](https://ec.europa.eu/growth/tools-databases/nando/)** (Informationssystem „New Approach Notified and Designated Organisations") finden Sie eine Liste mit notifizierten Stellen.
+
+<br/>
+
+##### Konformitätsbewertung selbst durchführen
+Wenn Ihr Produkt nicht von einer unabhängigen Stelle geprüft werden muss, steht es Ihnen frei, die Konformitätsbewertung selbst vorzunehmen. Dazu gehört auch die Abschätzung und die Dokumentation der möglichen Risiken, die bei der Verwendung Ihres Produkts auftreten könnten.
+
+<br/>
+
+##### Erstellung der technischen Dokumentation
+Ihr technisches Dossier sollte alle Nachweise für die Übereinstimmung Ihres Produkts mit den technischen Anforderungen enthalten. Hier erfahren Sie, wie Sie die technische Dokumentation erstellen können.
+
+<br/>
