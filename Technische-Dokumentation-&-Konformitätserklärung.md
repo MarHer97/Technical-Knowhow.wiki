@@ -152,3 +152,5 @@ Wenn Ihr Produkt nicht von einer unabhängigen Stelle geprüft werden muss, steh
 Ihr technisches Dossier sollte alle Nachweise für die Übereinstimmung Ihres Produkts mit den technischen Anforderungen enthalten. Hier erfahren Sie, wie Sie die technische Dokumentation erstellen können.
 
 <br/>
+
+- [ ]
