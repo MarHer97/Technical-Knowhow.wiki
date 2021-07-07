@@ -62,6 +62,8 @@ Darüber hinaus müssen Sie darlegen, wie Sie mit den identifizierten Risiken um
 <br/>
 
 # EU-Konformitätserklärung
+Sie sind Hersteller eines Produkts, das Sie am Ende mit der CE-Kennzeichnung versehen. Das bedeutet, Sie übernehmen die volle Verantwortung dafür, dass Ihr Produkt den zugehörigen Richtlinien oder Verordnungen entspricht. **Um nachzuweisen, dass Sie die Richtlinie(n) oder Verordnung(en) eingehalten haben, benötigen Sie Technische Dokumentation.**
+
 **Eine [EU-Konformitätserklärung](https://ec.europa.eu/docsroom/documents/9781/attachments/1/translations) ist ein zwingend notwendiges Dokument, das entweder Sie als Hersteller oder Ihr bevollmächtigter Vertreter unterschreiben müssen, und mit dem Sie erklären, dass Ihre Produkte den EU-Anforderungen entsprechen. Mit der Unterzeichnung der Konformitätserklärung übernehmen Sie die volle Verantwortung dafür, dass Ihr Produkt dem geltenden EU-Recht entspricht.**
 
 <br/>
