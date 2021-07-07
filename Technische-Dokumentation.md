@@ -82,8 +82,7 @@ Darüber hinaus müssen Sie darlegen, wie Sie mit den identifizierten Risiken um
 * gegebenenfalls weitere Angaben.
 
 <br/>
-* Bei Importprodukten muss der Einführer sicherstellen, dass die Konformitätserklärung dem Produkt beim Versand beiliegt. Ferner ist er dazu verpflichtet, eine Kopie der Erklärung für einen Zeitraum von zehn Jahren ab dem Zeitpunkt des Inverkehrbringens des Produkts aufzubewahren.
 
+**Bei Importprodukten muss der Einführer sicherstellen, dass die Konformitätserklärung dem Produkt beim Versand beiliegt.** Ferner ist er dazu verpflichtet, eine Kopie der Erklärung für einen Zeitraum von zehn Jahren ab dem Zeitpunkt des Inverkehrbringens des Produkts aufzubewahren.
 
-
-Sie müssen die EU-Konformitätserklärung in die Sprache(n) übersetzen lassen, die in dem EU-Mitgliedstaat, in dem Ihr Produkt in den Verkehr gebracht wird, vorgeschrieben sind.
+**Sie müssen die EU-Konformitätserklärung in die Sprache(n) übersetzen lassen, die in dem EU-Mitgliedstaat, in dem Ihr Produkt in den Verkehr gebracht wird, vorgeschrieben sind.**
