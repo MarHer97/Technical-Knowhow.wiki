@@ -29,7 +29,7 @@ Ob Sie als Hersteller innerhalb oder außerhalb der EU ansässig sind, spielt ke
 
 * die **[Produkt Anforderungen](https://europa.eu/youreurope/business/product-requirements/compliance/identifying-product-requirements/index_de.htm)** ermitteln, die EU-weit und in dem Land gelten, in dem Sie das Produkt verkaufen möchten
 * überprüfen, ob für das Produkt eine CE-Kennzeichnung erforderlich istCE-Kennzeichnung
-* die geltende Konformitätsbewertung durchführen
+* die geltende **[Konformitätsbewertung](https://github.com/MarHer97/TechnicalKnowhow/wiki/Technische-Dokumentation-&-Konformit%C3%A4tserkl%C3%A4rung#eu-konformit%C3%A4tserkl%C3%A4rung)** durchführen
 * überprüfen, welche harmonisierten Normen für Ihr Produkt gelten
 * alle erforderlichen technischen Unterlagen erstellen (Produktbeschreibung, vorgesehene Verwendung, Entwurf, Herstellung, Betrieb usw.)
 * die EU-Konformitätserklärung ausstellen
