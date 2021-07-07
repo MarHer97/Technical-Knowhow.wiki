@@ -85,6 +85,14 @@ Sie sind Hersteller eines Produkts, das Sie am Ende mit der CE-Kennzeichnung ver
 
 <br/>
 
+**Häufig werden die folgenden Dokumente und Informationen aus Sicht der CE-Kennzeichnung gefordert:**
+
+* Recherche der relevanten Rechtsvorschriften, denen das Produkt entspricht, sowie jegliche harmonisierten Normen o.ä., die für den Konformitätsnachweis herangezogen wurden und Erklärung der Einhaltung
+* Technische Dokumentation 
+* Eine Risikobeurteilung bzw. -bewertung
+
+<br/>
+
 **Bei Importprodukten muss der Einführer sicherstellen, dass die Konformitätserklärung dem Produkt beim Versand beiliegt.** Ferner ist er dazu verpflichtet, eine Kopie der Erklärung für einen Zeitraum von zehn Jahren ab dem Zeitpunkt des Inverkehrbringens des Produkts aufzubewahren.
 
 **Sie müssen die EU-Konformitätserklärung in die Sprache(n) übersetzen lassen, die in dem EU-Mitgliedstaat, in dem Ihr Produkt in den Verkehr gebracht wird, vorgeschrieben sind.**
