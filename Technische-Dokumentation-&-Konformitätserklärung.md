@@ -39,6 +39,7 @@ Die technische Dokumentation sollte mindestens die folgenden Elemente enthalten:
 * Nennung der technischen Normen, deren Einhaltung geltend gemacht wird;
 * eine Aufstellung der Bauteile/Komponenten;
 * Prüf- und Messergebnisse.
+* **[Risikobewertung](https://github.com/MarHer97/TechnicalKnowhow/wiki/Technische-Dokumentation-&-Konformit%C3%A4tserkl%C3%A4rung#risikobewertung)**
 
 <br/>
 
