@@ -24,8 +24,6 @@ Die technische Dokumentation ist für den Nachweis erforderlich, dass das Produk
 
 <br/>
 
-<br/>
-
 ### Wie Sie die technische Dokumentation erstellen
 Die technische Dokumentation sollte mindestens die folgenden Elemente enthalten:
 
@@ -52,7 +50,7 @@ In der Regel können Sie selbst bestimmen, in welcher Sprache Sie die technische
 
 <br/>
 
-## Risikobewertung
+### Risikobewertung
 **Als Hersteller haben Sie die Pflicht, sämtliche potenziellen Risiken zu identifizieren, mit denen Ihr Produkt behaftet sein könnte, und in Erfahrung zu bringen, welche grundlegenden Anforderungen auf das Produkt anwendbar sind.** Diese Analyse muss in die technische Dokumentation aufgenommen werden. 
 
 Darüber hinaus müssen Sie darlegen, wie Sie mit den identifizierten Risiken umgegangen sind, um sicherzustellen, dass Ihr Produkt den anwendbaren Vorschriften entspricht. Dies könnte beispielsweise durch die Anwendung harmonisierter Normen geschehen.
@@ -82,7 +80,10 @@ Darüber hinaus müssen Sie darlegen, wie Sie mit den identifizierten Risiken um
 * Ihren Namen und Ihre Unterschrift;
 * das Ausstellungsdatum der Erklärung;
 * gegebenenfalls weitere Angaben.
-* Bei Importprodukten muss der Einführer sicherstellen, dass die Konformitätserklärung dem Produkt beim Versand beiliegt. Ferner ist er dazu verpflichtet, eine Kopie der Erklärung für einen Zeitraum von zehn Jahren ab dem Zeitpunkt des Inverkehrbringens des Produkts aufzubewahren.
 
 <br/>
+* Bei Importprodukten muss der Einführer sicherstellen, dass die Konformitätserklärung dem Produkt beim Versand beiliegt. Ferner ist er dazu verpflichtet, eine Kopie der Erklärung für einen Zeitraum von zehn Jahren ab dem Zeitpunkt des Inverkehrbringens des Produkts aufzubewahren.
+
+
+
 Sie müssen die EU-Konformitätserklärung in die Sprache(n) übersetzen lassen, die in dem EU-Mitgliedstaat, in dem Ihr Produkt in den Verkehr gebracht wird, vorgeschrieben sind.
