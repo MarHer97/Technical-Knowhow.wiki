@@ -153,4 +153,4 @@ Ihr technisches Dossier sollte alle Nachweise für die Übereinstimmung Ihres Pr
 
 <br/>
 
-- []
+- **[Weitere Informationen hier](https://www.compliance.gmbh/ce-dossier/)**
