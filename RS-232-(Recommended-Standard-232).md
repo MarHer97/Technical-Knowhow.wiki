@@ -31,15 +31,6 @@ Zur Potentialtrennung sowie zur Erhöhung der Störsicherheit werden optische Zw
 
 <br/>
 
-Die Übertragung erfolgt in Wörtern. Ein Wort entspricht dabei je nach Konfiguration fünf bis neun Bits, in dem dann ein einzelnes Zeichen kodiert ist. Meistens erfolgt die Kodierung gemäß ASCII. Häufig kommen auch (ASCII-)Steuercodes für die Ansteuerung eines Terminals wie VT100 zum Einsatz, diese sind im RS-232-Standard jedoch nicht definiert. Üblich ist daher, sieben bzw. acht Datenbits zu übertragen. Jedoch ist beispielsweise auch (nach Anpassung der Signalpegel) die Verarbeitung des 5-bit-Fernschreib-Codes möglich.
-Eine RS-232-Verbindung arbeitet (bit-)seriell mit je einer Datenleitung für beide Übertragungsrichtungen. Das heißt, die Bits werden nacheinander auf einer Leitung übertragen, im Gegensatz zur parallelen Datenübertragung. Die dafür nötige Seriell-Parallel-Wandlung geschieht meistens in sog. UARTs (entweder als integriertes Modul in einem Mikrocontroller oder als Einzelbaustein).
-Obwohl es zahllose andere serielle Schnittstellenarten gibt, wird die RS-232 traditionell „serielle Schnittstelle“ genannt, weil sie früher speziell im PC-Bereich die einzig übliche war.
-Die Datenübertragung erfolgt asynchron, es existiert also kein gemeinsamer Takt. Jeder Teilnehmer kann bei freier Leitung, zu jedem beliebigen Zeitpunkt, vollständige Datenwörter übertragen. Die Synchronisation in der Übertragung erfolgt durch den Empfänger als sogenannte Wortsynchronisation, also am Anfang durch die Signalflanke des Startbits.
-Die Synchronisation des Empfängers geschieht mit dem Start der Übertragung auf der Datenleitung, da das Stopp-Bit bzw. der Ruhezustand auf der Leitung den inversen Pegel zum Start-Bit aufweist. Der Empfänger synchronisiert sich so in die Mitte der einzelnen Datenbits und tastet die folgenden Bits des Datenwortes mit seiner eigenen Bitrate ab.
-Damit das funktioniert, dürfen die Bitraten von Sender und Empfänger nur einige Prozent voneinander abweichen. Jedes übertragene Wort muss somit von einem Startbit (logischer Wert 0) eingeleitet und mit mindestens einem Stopp-Bit (logischer Wert 1) abgeschlossen werden. Das Stopp-Bit ist kein Bit im eigentlichen Sinne, sondern bezeichnet die Mindestlänge der Pause bzw. des Ruhezustands. Daher können zwischen zwei Wörtern beliebig viele Stopp-Bits vorliegen, auch nichtganzzahlige Werte wie 1,5 Stopp-Bits. Damit ist gemeint, dass die Mindestdauer der Pause der Zeitdauer von 1,5 Bitzellen entspricht. Der Grund liegt darin, dass manche UARTs zwischen dem Empfang zweier Wörter eine etwas längere Pause von mehr als einer Bitdauer benötigen.
-Zwischen Start- und Stopp-Bit(s) werden die eigentlichen Nutzdaten (Datenbits) über die Taktzeit unverändert (NRZ-codiert) übertragen.
-
-<br/>
 
 #### Übertragung
 * Die Übertragung erfolgt in Wörtern. Ein Wort entspricht dabei je nach Konfiguration fünf bis neun Bits, in dem dann ein einzelnes Zeichen kodiert ist. Meistens erfolgt die Kodierung gemäß ASCII. Häufig kommen auch (ASCII-)Steuercodes für die Ansteuerung eines Terminals wie VT100 zum Einsatz, diese sind im RS-232-Standard jedoch nicht definiert. Üblich ist daher, sieben bzw. acht Datenbits zu übertragen. Jedoch ist beispielsweise auch (nach Anpassung der Signalpegel) die Verarbeitung des 5-bit-Fernschreib-Codes möglich.
@@ -76,3 +67,76 @@ Zwischen Start- und Stopp-Bit(s) werden die eigentlichen Nutzdaten (Datenbits) �
 * Spezielle Bitraten oder Paritätsverfahren sind im Standard nicht festgelegt.
 * Der Standard legt keine Bitraten fest, obwohl erwähnt wird, dass er für Übertragungsraten bis 20 kbit/s gedacht ist. Übliche UARTs, die in Verbindung mit der RS-232 verwendet werden, unterstützen Übertragungsraten von 115,2 kbit/s und mehr. Um ein definiertes Übertragungsverhalten zu erreichen, schreibt die Norm eine maximale Flankensteilheit am Sender und eine (von der Bitrate abhängige) minimale Flankensteilheit im Übergangsbereich −3 V…+3 V am Empfänger vor.
 * Manche Computer (wie der Amiga) akzeptieren als Eingang auch +5 V für Low und 0 V für High, deshalb reicht schon ein einfacher Inverter.
+
+<br/>
+
+<br/>
+
+## Leitungslänge und Übertragungsrate
+
+**Da die Signalqualität mit zunehmender Leitungslänge abnimmt, ist die Leitungslänge begrenzt.**
+
+**Ein begrenzender Faktor ist die Laufzeit des Signals. Da eine RS-232-Schnittstelle am Leitungsende nicht mit ihrem Wellenwiderstand abgeschlossen werden kann (zu große Verlustleistung), gibt es unweigerlich Leitungsreflexionen.** Mit zunehmender Übertragungsrate und Kabellänge stören die Reflexionen immer mehr die Datenübertragung. Die Norm verlangt, dass die Flankensteilheit am Sender den Wert 30 V/µs nicht überschreiten darf, womit die Auswirkungen der Reflexionen begrenzt werden. Empfängerseitig wird durch einen Schmitt-Trigger wieder ein Rechtecksignal mit sehr hoher Flankensteilheit hergestellt.
+
+Ein weiterer Aspekt ist, dass die Signalübertragung nicht differentiell, sondern asymmetrisch (single-ended bzw. unbalanced) erfolgt. Das zu übertragende Signal beinhaltet einen Gleichspannungsanteil und ist deshalb relativ empfindlich auf Gleichtaktstörungen. Solche Störungen können z. B. durch induktive Einkopplung in die Schleife RxD-GND entstehen. Weil sich alle Signale auf das gleiche GND-Signal beziehen, kann ein Strom auf der TxD-Leitung einen Spannungsabfall auf der GND-Leitung erzeugen, welcher zu einer Potentialverschiebung zwischen den beiden Kommunikationspartnern führt und beispielsweise auf der RxD-Leitung gesehen wird und Störungen verursacht.
+
+**Laut ursprünglichem Standard ist eine Kabelkapazität von max. 2500 pF zulässig, was bei Standardkabeln einer Kabellänge von max. 15 m (50 Fuß) entspricht. Mit Kabeln, welche eine besonders niedrige Kapazität aufweisen (beispielsweise UTP CAT-5 Kabel mit 55 pF/m), lassen sich konform zur Definition 45 m erreichen. Die nebenstehende Tabelle gibt Erfahrungswerte von Texas Instruments wieder.**
+
+**Die Probleme der gegenseitigen Beeinflussung über GND, fehlender Abschlusswiderstand etc. lassen sich durch eine differentielle Übertragung wie bei RS-485, LVDS etc. beheben.**
+
+<br/>
+
+#### Maximalwerte der Kabellänge nach Baudrate
+
+| **Datenrate (kBd)** | **Länge (m)** |
+| --- | --- |
+| 2,4 | 900 |
+| 4,8 | 300 |
+| 9,6 | 152 |
+| 19,2 | 15 |
+| 57,6 | 5 |
+| 115,2 | <2 |
+
+<br/>
+
+<br/>
+
+## Verkabelung und Stecker
+
+**Um zwei Geräte über die serielle Schnittstelle zu verbinden, müssen die „hörenden“ Leitungen des einen Gerätes mit den „sprechenden“ der anderen Seite verbunden werden.** Bei Terminals bzw. Rechnern (DTE– data terminal equipment) sind „sprechende“ Leitungen TxD, RTS und DTR, „hörende“ Leitungen sind RxD, CTS, DSR, DCD und RI. Bei Modems (DCE– data circuit-terminating equipment) ist es genau umgekehrt; es gibt die vom Terminal „gesprochenen“ Signale an die Gegenseite weiter und muss daher auf diese „hören“, andersherum werden die von der Gegenseite „gehörten“ Signale zum Terminal „weitergesagt“.
+
+<br/>
+
+<br/>
+
+
+## Pinbelegung des DB-9-Steckers
+
+<br/>
+
+**Male Stecker:** <br/>
+![Bild](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/CAN_Connecteur.svg/2560px-CAN_Connecteur.svg.png)
+
+<br/>
+
+**Female Stecker:** <br/>
+![Bild](https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/DE-9_Female.svg/2560px-DE-9_Female.svg.png)
+
+<br/>
+
+<br/>
+
+| **Abkürzung** | **Name** | **Beschreibung** | **PIN Nr. DB 25** | **PIN Nr. DB 9** | 
+| :--- | :--- | :--- | ---: | ---: | 
+|  | Common Ground | Gemeinsame Abschirmmasse (nicht Datenmasse) | 1 | |
+| TxD, TX, TD | Transmit Data | Leitung für ausgehende (von DTE gesendete) Daten (negative Logik) | 2 | 3 |
+| RxD, RX, RD | Receive Data	 | Leitung für eingehende (von DTE zu empfangende) Daten (negative Logik).	| 3 | 2 |
+| RTS | Request to Send	 | „Sendeanforderung“; ein High-Pegel an diesem Ausgang signalisiert, dass DTE Daten senden möchte	 | 4 |7 |
+| RTR | Ready to Receive | „Empfangsstatus“; ein High-Pegel an diesem Ausgang signalisiert der Gegenstelle, dass DTE bereit ist, Daten zu empfangen	 | 4 | 7|
+| CTS | Clear to Send | „Sendeerlaubnis“; Ein High-Pegel an diesem Eingang ist ein Signal der Gegenstelle, dass sie Daten von DTE entgegennehmen kann	 | 5 | 8 |
+| DSR | Data Set Ready	 | Ein High-Pegel an diesem Eingang ist ein Signal der Gegenstelle, dass sie im Prinzip einsatzbereit ist (aber nicht notwendigerweise auch empfangsbereit, siehe CTS) | 6 | 6 |
+| GND | Ground | Signalmasse. Die Signalspannungen werden gegen diese Leitung gemessen.	 | 7 | 5 |
+| DCD, CD, RLSD	 | (Data) Carrier Detect | Mit einem High-Pegel an diesem Eingang signalisiert die Gegenstelle, dass sie einlaufende Daten auf der Leitung erkennt (dem Namen nach ist das die Modulationsträger-Erkennung) und an DTE weitergeben möchte	 | 8 | 1 |
+| DTR | Data Terminal Ready | Mit einem High-Pegel an diesem Ausgang signalisiert DTE seine Betriebsbereitschaft an die Gegenstelle. Damit kann die Gegenstelle, z. B. ein Modem, aktiviert oder auch zurückgesetzt werden. Üblicherweise antwortet die Gegenstelle mit einem High-Pegel auf DSR| 20 | 4 |
+| RI | Ring Indicator	 | Ein High-Pegel an diesem Eingang signalisiert dem DTE-Gerät, dass ein Anruf ankommt, d. h., dass jemand eine Datenverbindung aufbauen will („ring“ ist engl. für „klingeln“; besonders bei Telefonen und im übertragenen Sinne auch bei Modems). Siehe auch Rufspannung.| 22 | 9 | 
+
