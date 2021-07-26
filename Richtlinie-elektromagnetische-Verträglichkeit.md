@@ -68,7 +68,7 @@ Wesentliche Anforderungen nach Artikel 6
 #### Konformitätsbewertungsverfahren für Geräte nach Artikel 14
 **Die Übereinstimmung von Geräten mit den in Anhang I aufgeführten wesentlichen Anforderungen wird anhand eines der folgenden Konformitätsbewertungsverfahren nachgewiesen:**
 
-> a) interne Fertigungskontrolle nach Anhang II; 
+> a) interne Fertigungskontrolle nach Anhang II; <br/>
 > b) EU-Baumusterprüfung, gefolgt von der Konformität mit der Bauart auf der Grundlage einer internen Fertigungskontrolle nach Anhang III. 
 
 Der Hersteller kann entscheiden, die Anwendung des Verfahrens nach Absatz 1 Buchstabe b auf einige Aspekte der wesentlichen Anforderungen zu beschränken, sofern für die anderen Aspekte der wesentlichen Anforderungen das Verfahren nach Absatz 1 Buchstabe a durchgeführt wird.
@@ -118,11 +118,12 @@ Der Hersteller kann entscheiden, die Anwendung des Verfahrens nach Absatz 1 Buch
 >
 > In den technischen Unterlagen sind die anwendbaren Anforderungen aufzuführen und der Entwurf, die Herstellung und der Betrieb des Geräts zu erfassen, soweit sie für die Bewertung von Belang sind. Die technischen Unterlagen enthalten soweit zutreffend zumindest folgende Elemente:
 >
-> b) Entwürfe, Fertigungszeichnungen und -pläne von Bauteilen, Baugruppen, Schaltkreisen usw.;
-> c) Beschreibungen und Erläuterungen, die zum Verständnis dieser Zeichnungen und Pläne sowie der Funktionsweise des Geräts erforderlich sind;
-> d) eine Aufstellung, welche harmonisierten Normen, deren Fundstellen im Amtsblatt der Europäischen Union veröffentlicht wurden, vollständig oder in Teilen angewandt worden sind;
-> e) die Ergebnisse der Konstruktionsberechnungen, Prüfungen usw.;
-> f) die Prüfberichte.
+> a) eine allgemeine Beschreibung des Geräts;
+> b) Entwürfe, Fertigungszeichnungen und -pläne von Bauteilen, Baugruppen, Schaltkreisen usw.; <br/>
+> c) Beschreibungen und Erläuterungen, die zum Verständnis dieser Zeichnungen und Pläne sowie der Funktionsweise des Geräts erforderlich sind; <br/>
+> d) eine Aufstellung, welche harmonisierten Normen, deren Fundstellen im Amtsblatt der Europäischen Union veröffentlicht wurden, vollständig oder in Teilen angewandt worden sind; <br/>
+> e) die Ergebnisse der Konstruktionsberechnungen, Prüfungen usw.; <br/>
+> f) die Prüfberichte. <br/>
 
 <br/>
 
@@ -144,7 +145,5 @@ Die in Nummer 5 genannten Pflichten des Herstellers können von seinem Bevollmä
 <br/>
 
 <br/>
-
-
 
 
