@@ -118,7 +118,7 @@ Der Hersteller kann entscheiden, die Anwendung des Verfahrens nach Absatz 1 Buch
 >
 > In den technischen Unterlagen sind die anwendbaren Anforderungen aufzuführen und der Entwurf, die Herstellung und der Betrieb des Geräts zu erfassen, soweit sie für die Bewertung von Belang sind. Die technischen Unterlagen enthalten soweit zutreffend zumindest folgende Elemente:
 >
-> a) eine allgemeine Beschreibung des Geräts;
+> a) eine allgemeine Beschreibung des Geräts; <br/>
 > b) Entwürfe, Fertigungszeichnungen und -pläne von Bauteilen, Baugruppen, Schaltkreisen usw.; <br/>
 > c) Beschreibungen und Erläuterungen, die zum Verständnis dieser Zeichnungen und Pläne sowie der Funktionsweise des Geräts erforderlich sind; <br/>
 > d) eine Aufstellung, welche harmonisierten Normen, deren Fundstellen im Amtsblatt der Europäischen Union veröffentlicht wurden, vollständig oder in Teilen angewandt worden sind; <br/>
