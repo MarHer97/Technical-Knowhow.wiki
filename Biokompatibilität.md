@@ -1,3 +1,13 @@
+> **Als biokompatibel (gr. bios = Leben + kompatibel = verträglich) bezeichnet man Werkstoffe oder Baugruppen, die keinen negativen Einfluss auf Lebewesen in ihrer Umgebung haben.** Besonders relevant ist die Biokompatibilität von Implantaten, da diese sich für einen langen Zeitraum in direktem Kontakt zu einem Lebewesen befinden.
+
+**Die Zertifizierung der Biokompatibilität von medizinischen Werkstoffen und Produkten erfolgt nach `[ISO 10993](https://de.wikipedia.org/wiki/ISO_10993)`.** 
+
+Die Norm `ISO 10993` ist eine ISO-Normenreihe zur biologischen Beurteilung von Medizinprodukten. Die Norm ist vor allem relevant für Hersteller von Medizinprodukten und Prüflaboratorien. Ziel der Norm ist es die biologische Beurteilung hinsichtlich der Verträglichkeit der eingesetzten Materialien mit dem Körper zu bewerten. Es werden damit nicht nur Produkte, sondern auch Ausgangsstoffe zur Herstellung von Medizinprodukten untersucht. 
+
+<br/>
+
+<br/>
+
 <br/>
 
 ## Was ist Biokompatibilität?
