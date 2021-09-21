@@ -71,3 +71,13 @@ Weitere Materialien, die in der Medizintechnik einen festen Platz haben sind Pol
 * Perfluoralkoxy-Polymere (PFA)
 * Fluorethylenpropylen (FEP)
 * Ethylen-Tetrafluorethylen-Copolymer (ETFE)
+
+<br/>
+
+<br/>
+
+## DIN- ISO-10993 Einstufung und FDA-Konformität
+**Neben der USP Class VI-Zulassung, die tatsächlich oft lediglich als Mindestanforderung für Biokompatibilität gesehen wird, gewinnt der DIN-ISO-10993-Standard zunehmend an Bedeutung. Dieses Testverfahren ist deutlich zeitaufwändiger und teurer. Auch wenn der ISO-10993-Standard der strengere Standard ist, ist es dennoch empfehlenswert abzuwägen, ob für die angestrebte Verwendung des biokompatiblen Materials bzw. des fertigen Produktes eine solche Zertifizierung nötig ist. Denn für die Mehrheit der Anwendungen genügt eine USP Class VI-Einstufung oder sogar eine niedrigere USP Class-Zertifizierung.**
+
+Oft liest man auch von FDA-zugelassenen Materialien. **FDA-Konformität ist vor allem wichtig für die Anwendung im Lebensmittelbereich. Im Paragrafen CFR 21.177.2600 der FDA-Richtlinien werden beispielsweise „Gummiartikel, die für eine wiederholte Anwendung vorgesehen sind“ behandelt.** Es führt zugelassene Elastomere und Substanzen auf, die zu deren Herstellung verwendet werden. Meist wird die [FDA-Konformität](https://www.rct-online.de/magazin/was-bedeutet-fda-konform/) parallel zur USP Class VI-Zertifizierung aufgeführt.
+
