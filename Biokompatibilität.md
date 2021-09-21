@@ -43,3 +43,29 @@ Generell werden Tests durchgeführt, die zu einer von zwei Kategorien gehören. 
 <br/>
 
 **Eine wichtige Klassifizierung, vor allem für medizinische Kunststoffe, ist die [USP Class VI-Einstufung](https://www.rct-online.de/magazin/biokompatibilitaet/), die in der United States Pharmacopeia (USP), einem jährlich neu aufgelegtem Handbuch für Arzneimittel, beschrieben ist. In Artikel <88> werden Richtlinien und Testprotokolle für medizinische Elastomere und andere Kunststoffe und polymere Werkstoffe erläutert.**
+
+<br/>
+
+<br/>
+
+### Unterteilung der Biokompatibilität
+Falls sich ein Material nicht als inkompatibel beschreiben lässt, erfolgt die Unterteilung der Biokompatibilität in drei Begriffe: biotolerant, bioinert und bioaktiv:
+
+<br/>
+
+#### 01 Biotolerant
+**Die Produkte, welche als „biotolerant“ bezeichnet werden, lassen eine Verweildauer des Medizinproduktes im Körper von Monaten bis hin zu mehreren Jahren zu.** Es treten geringfügige Mängel in der Gewebereaktion auf. Diese Art ist nicht bioaktiv und nicht langfristig „bioinert“. Unter dem Begriff langfristig versteht man, dass es keine Zersetzung, keine Zellveränderung und keine toxische Wirkung in der Einsatzzeit (in vivo) gibt.
+
+<br/>
+
+#### 02 Bioinert
+**Der Begriff „bioinert“ beinhaltet eigentlich, dass es zu keiner chemischen und/oder biologischen Wechselwirkung zwischen Implantat und dem Gewebe kommt. Es werden keine toxischen Substanzen freigesetzt. Ganz ist dies jedoch nie zu erreichen, da immer eine Wechselwirkung zwischen Gewebe und Implantat auftritt.** Wenn diese Wechselwirkung jedoch hinreichend gering ist, so dass zu keinem Zeitpunkt die in den Körper eingetragenen Stoffe bestimmte Grenzwerte überschreiten, spricht man von einem bioinerten Werkstoff. 
+
+<br/>
+
+#### 03 Bioaktiv
+**In der Endoprothetik versteht man unter „bioaktiv“ die Reaktion eines Knochens auf das Implantat, welche eine Adhäsion vom Knochen an der Grenzschicht zum Implantat zulässt.** Dies kann durch eine Beschichtung erreicht werden. So kann ein bioinerter Werkstoff z. B. durch eine Beschichtung „bioaktiv“ reagieren. 
+
+<br/>
+
+<br/>
