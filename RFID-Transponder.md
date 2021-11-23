@@ -1,3 +1,5 @@
+<br/>
+
 ## Definition
 
 **RFID ist ein Akronym für „Radio Frequency Identification“ und bedeutet die Identifizierung von Dingen per Funk, also ohne sie zu berühren. Es geht darum, Daten kontaktlos aus einem Speicher auszulesen, hineinzuschreiben oder zu löschen.** Diese Daten identifizieren einen Gegenstand eindeutig und beschreiben seine Eigenschaften, wie Typ, Herstelldatum oder Preis. 
